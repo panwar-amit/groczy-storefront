@@ -41,6 +41,7 @@
     "@spartacus/user": "~221121.21.0",
     "angular-oauth2-oidc": "20.0.2",
     "agentic-shopping-assistant-sap": "^1.0.0",
+    "easy-google-login-sap": "^1.0.0",
     "groczy-banners-sap": "^1.0.0",
     "groczy-buy-again-sap": "^1.0.0",
     "groczy-details-sap": "^1.0.0",

@@ -5,6 +5,7 @@ import { StoreModule } from '@ngrx/store';
 import { I18nConfig, provideConfig } from '@spartacus/core';
 import { AppRoutingModule, BaseStorefrontModule } from '@spartacus/storefront';
 import { ShoppingAssistantModule } from 'agentic-shopping-assistant-sap';
+import { EasyGoogleLoginModule } from 'easy-google-login-sap';
 import { GroczyBannersModule } from 'groczy-banners-sap';
 import { BuyAgainModule } from 'groczy-buy-again-sap';
 import { DetailsModule } from 'groczy-details-sap';
@@ -32,6 +33,7 @@ import { FeaturesModule } from './features.module';
     SubstitutesModule,
     BuyAgainModule,
     ShoppingAssistantModule,
+    EasyGoogleLoginModule,
     ConfigurationModule,
   ],
   providers: [
