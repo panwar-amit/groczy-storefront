@@ -1,5 +1,6 @@
 import { NgModule } from '@angular/core';
 import { translationChunksConfig, translationsEn, translationsHi } from '@spartacus/assets';
+import { ShoppingAssistantConfig } from 'agentic-shopping-assistant-sap';
 import { AuthConfig, I18nConfig, OccConfig, SiteContextConfig, provideConfig, provideConfigFactory } from '@spartacus/core';
 import { defaultCmsContentProviders, layoutConfigFactory, mediaConfig } from '@spartacus/storefront';
 
@@ -29,6 +30,8 @@ const backend = document.querySelector<HTMLMetaElement>('meta[name=groczy-backen
     provideConfig(<I18nConfig>{
       i18n: { resources: { en: translationsEn, hi: translationsHi }, chunks: translationChunksConfig, fallbackLang: 'en' },
     }),
+    // The assistant speaks and understands English as in India. Hindi is set in its library.
+    provideConfig(<ShoppingAssistantConfig>{ shoppingAssistant: { locales: { groczy: { en: 'en-IN' } } } }),
   ],
 })
 export class ConfigurationModule {}

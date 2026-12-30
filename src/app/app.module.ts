@@ -2,7 +2,9 @@ import { HTTP_INTERCEPTORS } from '@angular/common/http';
 import { NgModule } from '@angular/core';
 import { EffectsModule } from '@ngrx/effects';
 import { StoreModule } from '@ngrx/store';
+import { I18nConfig, provideConfig } from '@spartacus/core';
 import { AppRoutingModule, BaseStorefrontModule } from '@spartacus/storefront';
+import { ShoppingAssistantModule } from 'agentic-shopping-assistant-sap';
 import { GroczyBannersModule } from 'groczy-banners-sap';
 import { BuyAgainModule } from 'groczy-buy-again-sap';
 import { DetailsModule } from 'groczy-details-sap';
@@ -11,6 +13,7 @@ import { PayModule } from 'groczy-pay-sap';
 import { SlotsModule } from 'groczy-slots-sap';
 import { SubstitutesModule } from 'groczy-substitutes-sap';
 import { AnonymousConsentsInterceptor } from './anonymous-consents.interceptor';
+import { assistantTexts } from './assistant-texts';
 import { ConfigurationModule } from './configuration.module';
 import { FeaturesModule } from './features.module';
 
@@ -28,8 +31,12 @@ import { FeaturesModule } from './features.module';
     PayModule,
     SubstitutesModule,
     BuyAgainModule,
+    ShoppingAssistantModule,
     ConfigurationModule,
   ],
-  providers: [{ provide: HTTP_INTERCEPTORS, useClass: AnonymousConsentsInterceptor, multi: true }],
+  providers: [
+    { provide: HTTP_INTERCEPTORS, useClass: AnonymousConsentsInterceptor, multi: true },
+    provideConfig(<I18nConfig>{ i18n: { resources: assistantTexts } }),
+  ],
 })
 export class AppModule {}
