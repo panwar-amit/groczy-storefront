@@ -1,0 +1,33 @@
+{
+  "/occ": {
+    "target": "https://localhost:9002",
+    "secure": false,
+    "changeOrigin": true,
+    "headers": {
+      "origin": "https://localhost:9002"
+    }
+  },
+  "/medias": {
+    "target": "https://localhost:9002",
+    "secure": false,
+    "changeOrigin": true
+  },
+  "/acceleratorservices": {
+    "target": "https://localhost:9002",
+    "secure": false,
+    "changeOrigin": true,
+    "headers": {
+      "origin": "https://localhost:9002"
+    }
+  },
+  "/authorizationserver": {
+    "target": "https://localhost:9002",
+    "secure": false,
+    "changeOrigin": true,
+    "headers": {
+      "origin": "http://localhost:4300"
+    },
+    "autoRewrite": true,
+    "protocolRewrite": "http"
+  }
+}
