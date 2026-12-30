@@ -1,13 +1,13 @@
 # Groczy storefront
 
-The storefront of [Groczy](https://github.com/panwar-amit/easy-grocery), an Indian grocery store on SAP Commerce: composable storefront (Spartacus) 221121.21 on Angular 21, in English and Hindi. The app itself is small. Its pages come from SAP Commerce, its look and its GST statement from three [libraries](https://github.com/panwar-amit/spartacus-libraries).
+The storefront of [Groczy](https://github.com/panwar-amit/easy-grocery), an Indian grocery store on SAP Commerce: composable storefront (Spartacus) 221121.21 on Angular 21, in English and Hindi. The app itself is small. Its pages come from SAP Commerce, its look, its GST statement and the product details from four [libraries](https://github.com/panwar-amit/spartacus-libraries).
 
 ## Run it
 
 1. Install the extensions of [easy-grocery](https://github.com/panwar-amit/easy-grocery) in SAP Commerce.
 2. The packages `@spartacus/*` of this version come from SAP's own npm repository, for customers of SAP Commerce Cloud. Put your access into an `.npmrc`, as SAP's guide for the composable storefront says. Git ignores that file. **Never commit it.**
-3. The three libraries `groczy-theme-sap`, `groczy-banners-sap` and `groczy-gst-sap` are not on npm yet, so `npm install` does not find them. Build them in their repository, which is still private, and install the folders that the build writes to `dist`.
-3. Then:
+3. The four libraries `groczy-theme-sap`, `groczy-banners-sap`, `groczy-gst-sap` and `groczy-details-sap` are not on npm yet, so `npm install` does not find them. Build them in their repository, which is still private, and install the folders that the build writes to `dist`.
+4. Then:
 
 ```bash
 npm install
