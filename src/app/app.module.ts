@@ -4,9 +4,11 @@ import { EffectsModule } from '@ngrx/effects';
 import { StoreModule } from '@ngrx/store';
 import { AppRoutingModule, BaseStorefrontModule } from '@spartacus/storefront';
 import { GroczyBannersModule } from 'groczy-banners-sap';
+import { BuyAgainModule } from 'groczy-buy-again-sap';
 import { DetailsModule } from 'groczy-details-sap';
 import { GstModule } from 'groczy-gst-sap';
 import { SlotsModule } from 'groczy-slots-sap';
+import { SubstitutesModule } from 'groczy-substitutes-sap';
 import { AnonymousConsentsInterceptor } from './anonymous-consents.interceptor';
 import { ConfigurationModule } from './configuration.module';
 import { FeaturesModule } from './features.module';
@@ -22,6 +24,8 @@ import { FeaturesModule } from './features.module';
     GstModule,
     DetailsModule,
     SlotsModule,
+    SubstitutesModule,
+    BuyAgainModule,
     ConfigurationModule,
   ],
   providers: [{ provide: HTTP_INTERCEPTORS, useClass: AnonymousConsentsInterceptor, multi: true }],
