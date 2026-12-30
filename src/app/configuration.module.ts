@@ -30,8 +30,8 @@ const backend = document.querySelector<HTMLMetaElement>('meta[name=groczy-backen
     provideConfig(<I18nConfig>{
       i18n: { resources: { en: translationsEn, hi: translationsHi }, chunks: translationChunksConfig, fallbackLang: 'en' },
     }),
-    // The assistant speaks and understands English as in India. Hindi is set in its library.
-    provideConfig(<ShoppingAssistantConfig>{ shoppingAssistant: { locales: { groczy: { en: 'en-IN' } } } }),
+    // Customers speak English as in India, or Hindi, on the pages of both languages.
+    provideConfig(<ShoppingAssistantConfig>{ shoppingAssistant: { locales: { groczy: { en: 'en-IN' } }, spoken: { groczy: ['en', 'hi'] } } }),
   ],
 })
 export class ConfigurationModule {}
