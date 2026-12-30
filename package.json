@@ -43,6 +43,7 @@
     "groczy-banners-sap": "^1.0.0",
     "groczy-details-sap": "^1.0.0",
     "groczy-gst-sap": "^1.0.0",
+    "groczy-slots-sap": "^1.0.0",
     "groczy-theme-sap": "^1.0.0",
     "i18next": "^25.10.10",
     "i18next-http-backend": "^3.0.1",

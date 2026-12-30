@@ -6,6 +6,7 @@ import { AppRoutingModule, BaseStorefrontModule } from '@spartacus/storefront';
 import { GroczyBannersModule } from 'groczy-banners-sap';
 import { DetailsModule } from 'groczy-details-sap';
 import { GstModule } from 'groczy-gst-sap';
+import { SlotsModule } from 'groczy-slots-sap';
 import { AnonymousConsentsInterceptor } from './anonymous-consents.interceptor';
 import { ConfigurationModule } from './configuration.module';
 import { FeaturesModule } from './features.module';
@@ -20,6 +21,7 @@ import { FeaturesModule } from './features.module';
     GroczyBannersModule,
     GstModule,
     DetailsModule,
+    SlotsModule,
     ConfigurationModule,
   ],
   providers: [{ provide: HTTP_INTERCEPTORS, useClass: AnonymousConsentsInterceptor, multi: true }],
