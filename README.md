@@ -1,12 +1,12 @@
 # Groczy storefront
 
-The storefront of [Groczy](https://github.com/panwar-amit/easy-grocery), an Indian grocery store on SAP Commerce: composable storefront (Spartacus) 221121.21 on Angular 21, in English and Hindi. The app itself is small. Its pages come from SAP Commerce, its look, its GST statement, the product details, the delivery times, the substitutes and "buy again" from seven [libraries](https://github.com/panwar-amit/spartacus-libraries).
+The storefront of [Groczy](https://github.com/panwar-amit/easy-grocery), an Indian grocery store on SAP Commerce: composable storefront (Spartacus) 221121.21 on Angular 21, in English and Hindi. The app itself is small. Its pages come from SAP Commerce, its look, its GST statement, the product details, the delivery times, the substitutes, "buy again" and the online payment from eight [libraries](https://github.com/panwar-amit/spartacus-libraries).
 
 ## Run it
 
 1. Install the extensions of [easy-grocery](https://github.com/panwar-amit/easy-grocery) in SAP Commerce.
 2. The packages `@spartacus/*` of this version come from SAP's own npm repository, for customers of SAP Commerce Cloud. Put your access into an `.npmrc`, as SAP's guide for the composable storefront says. Git ignores that file. **Never commit it.**
-3. The seven libraries `groczy-theme-sap`, `groczy-banners-sap`, `groczy-gst-sap`, `groczy-details-sap`, `groczy-slots-sap`, `groczy-substitutes-sap` and `groczy-buy-again-sap` are not on npm yet, so `npm install` does not find them. Build them in their repository, which is still private, and install the folders that the build writes to `dist`.
+3. The eight libraries `groczy-theme-sap`, `groczy-banners-sap`, `groczy-gst-sap`, `groczy-pay-sap`, `groczy-details-sap`, `groczy-slots-sap`, `groczy-substitutes-sap` and `groczy-buy-again-sap` are not on npm yet, so `npm install` does not find them. Build them in their repository, which is still private, and install the folders that the build writes to `dist`.
 4. Then:
 
 ```bash
@@ -38,7 +38,7 @@ It runs on `http://localhost:4300` and passes requests on to SAP Commerce on `ht
 
 Tell SAP Commerce the address: see the extension `groczystorefront`. If SAP Commerce has an address of its own for browsers, put it into the meta tag `groczy-backend` in `src/index.html` instead.
 
-> **A sample shop.** The payment is SAP's mock: no money moves, and never type a real card number into it.
+> **A sample shop.** The card form is SAP's mock: no money moves, and never type a real card number into it. Paytm and Google Pay (UPI) appear when SAP Commerce has a Paytm account, see the extension `groczypaytm`.
 
 ## Licence
 

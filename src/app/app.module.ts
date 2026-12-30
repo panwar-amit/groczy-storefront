@@ -7,6 +7,7 @@ import { GroczyBannersModule } from 'groczy-banners-sap';
 import { BuyAgainModule } from 'groczy-buy-again-sap';
 import { DetailsModule } from 'groczy-details-sap';
 import { GstModule } from 'groczy-gst-sap';
+import { PayModule } from 'groczy-pay-sap';
 import { SlotsModule } from 'groczy-slots-sap';
 import { SubstitutesModule } from 'groczy-substitutes-sap';
 import { AnonymousConsentsInterceptor } from './anonymous-consents.interceptor';
@@ -24,6 +25,7 @@ import { FeaturesModule } from './features.module';
     GstModule,
     DetailsModule,
     SlotsModule,
+    PayModule,
     SubstitutesModule,
     BuyAgainModule,
     ConfigurationModule,
