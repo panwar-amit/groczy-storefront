@@ -1,12 +1,20 @@
 {
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "version": 1,
+  "newProjectRoot": "projects",
   "cli": {
     "analytics": false
   },
   "projects": {
     "groczy-storefront": {
       "projectType": "application",
+      "schematics": {
+        "@schematics/angular:component": {
+          "style": "scss"
+        },
+        "@schematics/angular:directive": {},
+        "@schematics/angular:pipe": {}
+      },
       "root": "",
       "sourceRoot": "src",
       "prefix": "app",
@@ -14,13 +22,13 @@
         "build": {
           "builder": "@angular/build:application",
           "options": {
-            "outputPath": "dist",
+            "outputPath": "dist/groczy-storefront",
             "browser": "src/main.ts",
             "index": "src/index.html",
             "polyfills": [
               "zone.js"
             ],
-            "tsConfig": "tsconfig.json",
+            "tsConfig": "tsconfig.app.json",
             "inlineStyleLanguage": "scss",
             "assets": [
               {
@@ -30,10 +38,10 @@
             ],
             "styles": [
               "src/styles.scss",
-              "src/styles/user.scss",
-              "src/styles/cart.scss",
-              "src/styles/order.scss",
-              "src/styles/checkout.scss",
+              "src/styles/spartacus/user.scss",
+              "src/styles/spartacus/cart.scss",
+              "src/styles/spartacus/order.scss",
+              "src/styles/spartacus/checkout.scss",
               "node_modules/groczy-theme-sap/groczy.css"
             ],
             "stylePreprocessorOptions": {
@@ -45,6 +53,12 @@
                   "import"
                 ]
               }
+            },
+            "scripts": [],
+            "server": "src/main.server.ts",
+            "prerender": false,
+            "ssr": {
+              "entry": "src/server.ts"
             }
           },
           "configurations": {
@@ -54,6 +68,11 @@
                   "type": "initial",
                   "maximumWarning": "3mb",
                   "maximumError": "4mb"
+                },
+                {
+                  "type": "anyComponentStyle",
+                  "maximumWarning": "4kB",
+                  "maximumError": "8kB"
                 }
               ],
               "outputHashing": "all"
@@ -62,6 +81,10 @@
               "optimization": false,
               "extractLicenses": false,
               "sourceMap": true
+            },
+            "noSsr": {
+              "ssr": false,
+              "prerender": false
             }
           },
           "defaultConfiguration": "production"
@@ -69,20 +92,85 @@
         "serve": {
           "builder": "@angular/build:dev-server",
           "options": {
-            "port": 4300,
-            "proxyConfig": "proxy.conf.json"
+            "port": 4200,
+            "ssl": true
           },
           "configurations": {
             "production": {
-              "buildTarget": "groczy-storefront:build:production"
+              "buildTarget": "groczy-storefront:build:production,noSsr"
             },
             "development": {
-              "buildTarget": "groczy-storefront:build:development"
+              "buildTarget": "groczy-storefront:build:development,noSsr"
             }
           },
           "defaultConfiguration": "development"
+        },
+        "extract-i18n": {
+          "builder": "@angular/build:extract-i18n"
+        },
+        "test": {
+          "builder": "@angular/build:karma",
+          "options": {
+            "polyfills": [
+              "zone.js",
+              "zone.js/testing"
+            ],
+            "tsConfig": "tsconfig.spec.json",
+            "inlineStyleLanguage": "scss",
+            "assets": [
+              {
+                "glob": "**/*",
+                "input": "public"
+              }
+            ],
+            "styles": [
+              "src/styles.scss",
+              "src/styles/spartacus/user.scss",
+              "src/styles/spartacus/cart.scss",
+              "src/styles/spartacus/order.scss",
+              "src/styles/spartacus/checkout.scss",
+              "node_modules/groczy-theme-sap/groczy.css"
+            ],
+            "scripts": [],
+            "stylePreprocessorOptions": {
+              "includePaths": [
+                "node_modules/"
+              ],
+              "sass": {
+                "silenceDeprecations": [
+                  "import"
+                ]
+              }
+            }
+          }
         }
       }
+    }
+  },
+  "schematics": {
+    "@schematics/angular:component": {
+      "type": "component"
+    },
+    "@schematics/angular:directive": {
+      "type": "directive"
+    },
+    "@schematics/angular:service": {
+      "type": "service"
+    },
+    "@schematics/angular:guard": {
+      "typeSeparator": "."
+    },
+    "@schematics/angular:interceptor": {
+      "typeSeparator": "."
+    },
+    "@schematics/angular:module": {
+      "typeSeparator": "."
+    },
+    "@schematics/angular:pipe": {
+      "typeSeparator": "."
+    },
+    "@schematics/angular:resolver": {
+      "typeSeparator": "."
     }
   }
 }

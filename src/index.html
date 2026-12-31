@@ -7,8 +7,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#47201A">
   <link rel="icon" type="image/png" href="favicon.png">
-  <!-- The address of SAP Commerce. Empty: the server of this page passes the calls on, as in proxy.conf.json -->
-  <meta name="groczy-backend" content="">
+  <!-- The addresses of SAP Commerce for OCC and for pictures, without a slash at the end. The browser and the server
+       that renders the pages use them. For SAP Commerce Cloud, write OCC_BACKEND_BASE_URL_VALUE and
+       MEDIA_BACKEND_BASE_URL_VALUE instead: it puts its own addresses there. -->
+  <meta name="occ-backend-base-url" content="https://localhost:9002">
+  <meta name="media-backend-base-url" content="https://localhost:9002">
 </head>
 <body>
   <app-root></app-root>
