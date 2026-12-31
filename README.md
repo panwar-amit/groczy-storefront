@@ -57,17 +57,11 @@ To see that it works: `curl -k https://localhost:4200/en/` shows the products in
 
 ## Settings in SAP Commerce
 
-For `https://localhost:4200`, in `local.properties`:
+For `https://localhost:4200` there is nothing to set: the extensions of easy-grocery bring this address. If you installed them when it was `http://localhost:4300`, update the repository and install `groczystorefront`, `groczypayment` and then `groczysignin` again. Until then the pages work, but signing in and the card form do not.
 
-```properties
-website.groczy.http=https://localhost:4200
-website.groczy.https=https://localhost:4200
-# The card form of SAP's mock goes straight to SAP Commerce, which must allow it. The second line replaces SAP's default.
-sop.post.url.groczy=https://localhost:9002/acceleratorservices/sop-mock/process
-corsfilter.acceleratorservices.allowedOrigins=http://localhost:4200 https://localhost:4200
-```
+For another address, see [groczystorefront](https://github.com/panwar-amit/easy-grocery/blob/main/groczystorefront/README.md) and [groczypayment](https://github.com/panwar-amit/easy-grocery/blob/main/groczypayment/README.md). Lines in `local.properties` do not work for these.
 
-Restart, and install the extension `groczysignin` again: it keeps a copy of the address. Until then the pages work, but signing in and the card form do not. OCC allows `https://localhost:4200` from the start. For the login with Google, add `https://localhost:4200` to the authorised origins of your client ID.
+For the login with Google, add `https://localhost:4200` to the authorised origins of your client ID.
 
 ## Tests
 
