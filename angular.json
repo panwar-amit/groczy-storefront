@@ -42,7 +42,7 @@
               "src/styles/spartacus/cart.scss",
               "src/styles/spartacus/order.scss",
               "src/styles/spartacus/checkout.scss",
-              "node_modules/groczy-theme-sap/groczy.css"
+              "node_modules/@amitpanwar/groczy-theme-sap/groczy.css"
             ],
             "stylePreprocessorOptions": {
               "includePaths": [
@@ -129,7 +129,7 @@
               "src/styles/spartacus/cart.scss",
               "src/styles/spartacus/order.scss",
               "src/styles/spartacus/checkout.scss",
-              "node_modules/groczy-theme-sap/groczy.css"
+              "node_modules/@amitpanwar/groczy-theme-sap/groczy.css"
             ],
             "scripts": [],
             "stylePreprocessorOptions": {

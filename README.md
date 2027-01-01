@@ -6,7 +6,7 @@ The storefront of [Groczy](https://github.com/panwar-amit/easy-grocery), an Indi
 
 1. Install the extensions of [easy-grocery](https://github.com/panwar-amit/easy-grocery) in SAP Commerce.
 2. The packages `@spartacus/*` of this version come from SAP's own npm repository, for customers of SAP Commerce Cloud. Put your access into an `.npmrc`, as SAP's guide for the composable storefront says. Git ignores that file. **Never commit it.**
-3. The [libraries](https://github.com/panwar-amit/spartacus-libraries) `groczy-…-sap`, `agentic-shopping-assistant-sap` and `easy-google-login-sap` come from npm. There is nothing to do for them.
+3. The [libraries](https://github.com/panwar-amit/spartacus-libraries) `@amitpanwar/groczy-…-sap`, `@amitpanwar/agentic-shopping-assistant-sap` and `@amitpanwar/easy-google-login-sap` come from npm. There is nothing to do for them.
 4. The shop must know the storefront's address, `https://localhost:4200`. See [Settings in SAP Commerce](#settings-in-sap-commerce).
 5. Then:
 
@@ -77,7 +77,7 @@ The first tests the app in Chrome. Lines with `EmptyError` are Spartacus startin
 | What | Where |
 |---|---|
 | Pages, menus, texts | SmartEdit, or the extension `groczycontent` |
-| Colours and layout | the library `groczy-theme-sap` |
+| Colours and layout | the library `@amitpanwar/groczy-theme-sap` |
 | Addresses of SAP Commerce | `src/index.html` |
 | Languages, sign-in | `src/app/spartacus/spartacus-configuration.module.ts` |
 | What Groczy adds to Spartacus | `src/app/groczy/groczy.module.ts` |
