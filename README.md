@@ -6,7 +6,7 @@ The storefront of [Groczy](https://github.com/panwar-amit/easy-grocery), an Indi
 
 1. Install the extensions of [easy-grocery](https://github.com/panwar-amit/easy-grocery) in SAP Commerce.
 2. The packages `@spartacus/*` of this version come from SAP's own npm repository, for customers of SAP Commerce Cloud. Put your access into an `.npmrc`, as SAP's guide for the composable storefront says. Git ignores that file. **Never commit it.**
-3. The libraries `groczy-theme-sap`, `groczy-banners-sap`, `groczy-gst-sap`, `groczy-pay-sap`, `groczy-details-sap`, `groczy-slots-sap`, `groczy-substitutes-sap`, `groczy-buy-again-sap`, `agentic-shopping-assistant-sap`, `easy-logins-sap` and `easy-google-login-sap` are not on npm yet, so `npm install` does not find them. Build them in their repository, which is still private, and install the folders that the build writes to `dist`.
+3. The [libraries](https://github.com/panwar-amit/spartacus-libraries) `groczy-…-sap`, `agentic-shopping-assistant-sap` and `easy-google-login-sap` come from npm. There is nothing to do for them.
 4. The shop must know the storefront's address, `https://localhost:4200`. See [Settings in SAP Commerce](#settings-in-sap-commerce).
 5. Then:
 
